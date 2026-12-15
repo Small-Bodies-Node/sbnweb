@@ -46,6 +46,56 @@ ALL of the head, style links, header and menu code is in the include. Edit that 
 <h2>New @ SBN</h2>
 <ul class="news">
 
+<!-- 2026.12.15 -->
+<li><span class="date">2026.12.15</span> Lucy Dinkinesh Lien Resolved Release
+	<ul>
+		<li><a href="/holdings/pds4-lucy.mission-v1.0/SUPPORT/dataset.shtml">Lucy Mission Archive</a> <code>urn:nasa:pds:lucy.mission::1.0</code></li>
+		<li><a href="/holdings/pds4-lucy.mission:document-v1.0/SUPPORT/dataset.shtml">Lucy Mission Documents</a> <code>urn:nasa:pds:lucy.mission:document::1.0</code></li>
+		<li><a href="/holdings/pds4-lucy.llorri-v2.0/SUPPORT/dataset.shtml">Lucy L'LORRI Archive v2.0</a> <code>urn:nasa:pds:lucy.llorri::2.0</code>
+			<ul>
+			<li><a href="/holdings/pds4-lucy.llorri:document-v2.0/SUPPORT/dataset.shtml">Lucy L'LORRI Documents v2.0</a> <code>urn:nasa:pds:lucy.llorri:document::2.0</code></li>
+			<li><a href="/holdings/pds4-lucy.llorri:calibration-v2.0/SUPPORT/dataset.shtml">Lucy L'LORRI Calibration Data v2.0</a> <code>urn:nasa:pds:lucy.llorri:calibration::2.0</code></li>
+			<li><a href="/holdings/pds4-lucy.llorri:data_dinkinesh_raw-v1.0/SUPPORT/dataset.shtml">Lucy L'LORRI Dinkinesh Raw Data</a> <code>urn:nasa:pds:lucy.llorri:data_dinkinesh_raw::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.llorri:data_dinkinesh_partially_processed-v1.0/SUPPORT/dataset.shtml">Lucy L'LORRI Dinkinesh Partially Processed Data</a> <code>urn:nasa:pds:lucy.llorri:data_dinkinesh_partially_processed::1.0</code></li>
+			</ul></li>
+		<li><a href="/holdings/pds4-lucy.leisa-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph LEISA Archive</a> <code>urn:nasa:pds:lucy.leisa::1.0</code>
+			<ul>
+			<li><a href="/holdings/pds4-lucy.leisa:document-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph LEISA Documents</a> <code>urn:nasa:pds:lucy.leisa:document::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.leisa:calibration-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph LEISA Calibration Products</a> <code>urn:nasa:pds:lucy.leisa:calibration::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.leisa:data_dinkinesh_raw-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph LEISA Dinkinesh Raw Data</a> <code>urn:nasa:pds:lucy.leisa:data_dinkinesh_raw::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.leisa:data_dinkinesh_calibrated-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph LEISA Dinkinesh Calibrated Data</a> <code>urn:nasa:pds:lucy.leisa:data_dinkinesh_calibrated::1.0</code></li>
+			</ul></li>
+		<li><a href="/holdings/pds4-lucy.mvic-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph MVIC Archive</a> <code>urn:nasa:pds:lucy.mvic::1.0</code>
+			<ul>
+			<li><a href="/holdings/pds4-lucy.mvic:document-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph MVIC Documents</a> <code>urn:nasa:pds:lucy.mvic:document::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.mvic:calibration-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph MVIC Calibration Products</a> <code>urn:nasa:pds:lucy.mvic:calibration::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.mvic:data_dinkinesh_raw-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph MVIC Dinkinesh Raw Data</a> <code>urn:nasa:pds:lucy.mvic:data_dinkinesh_raw::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.mvic:data_dinkinesh_calibrated-v1.0/SUPPORT/dataset.shtml">Lucy L'Ralph MVIC Dinkinesh Calibrated Data</a> <code>urn:nasa:pds:lucy.mvic:data_dinkinesh_calibrated::1.0</code></li>
+			</ul></li>
+		<li><a href="/holdings/pds4-lucy.ltes-v1.0/SUPPORT/dataset.shtml">Lucy L'TES Archive</a> <code>urn:nasa:pds:lucy.ltes::1.0</code>
+			<ul>
+			<li><a href="/holdings/pds4-lucy.ltes:document-v1.0/SUPPORT/dataset.shtml">Lucy L'TES Documents</a> <code>urn:nasa:pds:lucy.ltes:document::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.ltes:data_dinkinesh_raw-v1.0/SUPPORT/dataset.shtml">Lucy L'TES Dinkinesh Raw Data</a> <code>urn:nasa:pds:lucy.ltes:data_dinkinesh_raw::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.ltes:data_dinkinesh_hkraw-v1.0/SUPPORT/dataset.shtml">Lucy L'TES Dinkinesh Raw Housekeeping Data</a> <code>urn:nasa:pds:lucy.ltes:data_dinkinesh_hkraw::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.ltes:data_dinkinesh_calibrated-v1.0/SUPPORT/dataset.shtml">Lucy L'TES Dinkinesh Calibrated Data</a> <code>urn:nasa:pds:lucy.ltes:data_dinkinesh_calibrated::1.0</code></li>
+			</ul></li>
+		<li><a href="/holdings/pds4-lucy.rss-v1.0/SUPPORT/dataset.shtml">Lucy Radio Science Archive</a> <code>urn:nasa:pds:lucy.rss::1.0</code>
+			<ul>
+			<li><a href="/holdings/pds4-lucy.rss:document-v1.0/SUPPORT/dataset.shtml">Lucy Radio Science Documents</a> <code>urn:nasa:pds:lucy.rss:document::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.rss:data_dinkinesh_ion-v1.0/SUPPORT/dataset.shtml">Lucy Radio Science Dinkinesh Mission Dependent Ionosphere Data</a> <code>urn:nasa:pds:lucy.rss:data_dinkinesh_ion::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.rss:data_dinkinesh_sff-v1.0/SUPPORT/dataset.shtml">Lucy Radio Science Dinkinesh Small Forces File Data</a> <code>urn:nasa:pds:lucy.rss:data_dinkinesh_sff::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.rss:data_dinkinesh_trk234-v1.0/SUPPORT/dataset.shtml">Lucy Radio Science Dinkinesh Tracking Data</a> <code>urn:nasa:pds:lucy.rss:data_dinkinesh_trk234::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.rss:data_dinkinesh_skyfreq-v1.0/SUPPORT/dataset.shtml">Lucy Radio Science Dinkinesh Sky Frequency Data</a> <code>urn:nasa:pds:lucy.rss:data_dinkinesh_skyfreq::1.0</code></li>
+			</ul></li>
+		<li><a href="/holdings/pds4-lucy.ttcam-v1.0/SUPPORT/dataset.shtml">Lucy TTCam Archive</a> <code>urn:nasa:pds:lucy.ttcam::1.0</code>
+			<ul>
+			<li><a href="/holdings/pds4-lucy.ttcam:document-v1.0/SUPPORT/dataset.shtml">Lucy TTCam Documents</a> <code>urn:nasa:pds:lucy.ttcam:document::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.ttcam:calibration-v1.0/SUPPORT/dataset.shtml">Lucy TTCam Calibration Products</a> <code>urn:nasa:pds:lucy.ttcam:calibration::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.ttcam:data_dinkinesh_raw-v1.0/SUPPORT/dataset.shtml">Lucy TTCam Dinkinesh Raw Data</a> <code>urn:nasa:pds:lucy.ttcam:data_dinkinesh_raw::1.0</code></li>
+			<li><a href="/holdings/pds4-lucy.ttcam:data_dinkinesh_calibrated-v1.0/SUPPORT/dataset.shtml">Lucy TTCam Dinkinesh Calibrated Data</a> <code>urn:nasa:pds:lucy.ttcam:data_dinkinesh_calibrated::1.0</code></li>
+			</ul></li>
+	</ul></li>
+
 <!-- 2026.08.11 -->
 <li><span class="date">2026.08.11</span> New Horizons REX PDS3 to PDS4 conversion
 	<ul>
